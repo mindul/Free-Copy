@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <title>복사 방지 테스트 페이지</title>
+    <style>
+      body { -webkit-user-select: none; user-select: none; font: 16px sans-serif; padding: 40px; }
+      ::selection { background: transparent; }
+    </style>
+  </head>
+  <body oncontextmenu="return false" onselectstart="return false" ondragstart="return false">
+    <h1>복사 방지 테스트</h1>
+    <p id="target" style="user-select: none !important">이 문장은 복사가 금지된 텍스트입니다. COPY-ME-12345</p>
+    <p id="log"></p>
+    <script>
+      // 흔히 쓰이는 복사 방지 기법들
+      document.oncopy = () => false;
+      document.onmousedown = () => false;
+      document.addEventListener('copy', (e) => {
+        // 복사하면 출처 문구로 바꿔치기
+        e.clipboardData.setData('text/plain', '무단 복사 금지! 출처: example.com');
+        e.preventDefault();
+      });
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && ['c', 'a', 'x'].includes(e.key.toLowerCase())) e.preventDefault();
+      });
+      document.addEventListener('contextmenu', (e) => e.preventDefault());
+      document.addEventListener('selectstart', (e) => (e.returnValue = false));
+    </script>
+  </body>
+</html>

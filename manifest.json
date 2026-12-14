@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Free Copy - 복사 방지 해제",
+  "version": "1.0.0",
+  "description": "웹 페이지의 텍스트 선택/복사 방지를 해제하고, 선택한 텍스트를 강제로 클립보드에 복사합니다.",
+  "permissions": ["storage", "scripting", "contextMenus", "offscreen", "clipboardWrite", "activeTab", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    },
+    "default_title": "Free Copy",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "force-copy": {
+      "suggested_key": { "default": "Alt+Shift+C" },
+      "description": "선택한 텍스트 강제 복사"
+    }
+  }
+}

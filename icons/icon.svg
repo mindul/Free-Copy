@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#1a73e8"/>
+  <!-- 뒤쪽 문서 -->
+  <rect x="26" y="22" width="52" height="64" rx="9" fill="none" stroke="#fff" stroke-width="9" opacity="0.6"/>
+  <!-- 앞쪽 문서 -->
+  <rect x="44" y="40" width="54" height="66" rx="9" fill="#fff"/>
+  <rect x="55" y="56" width="32" height="7" rx="3.5" fill="#1a73e8"/>
+  <rect x="55" y="70" width="32" height="7" rx="3.5" fill="#1a73e8"/>
+  <rect x="55" y="84" width="20" height="7" rx="3.5" fill="#1a73e8"/>
+  <!-- 열린 자물쇠 배지 -->
+  <circle cx="96" cy="96" r="24" fill="#34a853" stroke="#1a73e8" stroke-width="5"/>
+  <path d="M89 93 v-8 a8 8 0 0 1 15.5 -2.5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <rect x="83" y="92" width="26" height="18" rx="4" fill="#fff"/>
+</svg>
